@@ -1,0 +1,10 @@
+{
+  "name": "embedded-interview-knowledge-base",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Docsify-based embedded software interview knowledge base.",
+  "scripts": {
+    "test": "node tools/validate-kb.js",
+    "serve": "python -m http.server 3030"
+  }
+}

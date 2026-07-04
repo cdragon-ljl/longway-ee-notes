@@ -1,0 +1,10 @@
+.superpowers/
+.tmp/
+.agents/
+.codex/
+docs/superpowers/
+node_modules/
+.docsify/
+dist/
+.DS_Store
+Thumbs.db
