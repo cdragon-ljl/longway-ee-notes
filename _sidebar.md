@@ -62,6 +62,9 @@
   * [调试方法论](/docs/projects/debugging-playbook.md)
   * [性能优化表达](/docs/projects/performance-optimization.md)
 
+* AI开发
+  * [模块总览](/docs/ai/README.md)
+
 * JD 匹配
   * [模块总览](/docs/jd/README.md)
   * [截图收件箱](/docs/jd/screenshot-inbox.md)

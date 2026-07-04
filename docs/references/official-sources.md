@@ -65,3 +65,16 @@
 | RKNPU2 Runtime | [Rockchip RKNPU2](https://github.com/airockchip/rknpu2) | 复习板端 NPU runtime、示例和驱动/库版本关系 |
 | ONNX | [ONNX official site](https://onnx.ai/) | 复习跨框架模型中间表示、opset 和模型导出 |
 | ONNX Runtime 量化 | [ONNX Runtime: Quantization](https://onnxruntime.ai/docs/performance/model-optimizations/quantization.html) | 复习静态/动态量化、校准、精度调试和性能权衡 |
+
+## AI 辅助开发
+
+| 主题 | 资料 | 用法 |
+| --- | --- | --- |
+| Prompt engineering | [OpenAI Docs: Prompt engineering](https://platform.openai.com/docs/guides/prompt-engineering) | 复习如何给模型明确目标、上下文、约束和输出格式 |
+| Function calling | [OpenAI Docs: Function calling](https://platform.openai.com/docs/guides/function-calling) | 理解模型如何选择并调用外部工具或结构化函数 |
+| File search / RAG | [OpenAI Docs: File search](https://platform.openai.com/docs/guides/tools-file-search) | 复习检索增强生成如何结合私有资料回答问题 |
+| Claude 提示词 | [Anthropic Docs: Prompt engineering overview](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview) | 对比通用提示词方法和多轮任务拆解 |
+| Gemini 提示词 | [Google AI for Developers: Prompting strategies](https://ai.google.dev/gemini-api/docs/prompting-strategies) | 对比模型输入组织、示例和约束表达 |
+| Copilot | [GitHub Docs: Copilot best practices](https://docs.github.com/en/copilot/using-github-copilot/best-practices-for-using-github-copilot) | 复习代码助手在编辑器内补全、解释和测试生成的边界 |
+| Transformer | [Attention Is All You Need](https://arxiv.org/abs/1706.03762) | 浅层理解注意力机制、上下文和现代 LLM 的基础架构 |
+| 本地模型 | [Ollama API documentation](https://github.com/ollama/ollama/blob/main/docs/api.md) | 了解本地模型服务、离线推理和隐私场景 |

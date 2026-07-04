@@ -28,6 +28,7 @@
 | [网络编程](docs/network/README.md) | 嵌入式联网问题定位 | Socket、TCP/UDP、协议、抓包 |
 | [并发](docs/concurrency/README.md) | 多线程多进程基础 | 同步、IPC、死锁、性能 |
 | [项目能力](docs/projects/README.md) | 把经验讲成证据 | 架构、调试、性能、量产问题 |
+| [AI开发](docs/ai/README.md) | 用 AI 提升开发调试效率 | 提示词、日志分析、代码审查、原理边界 |
 | [JD 匹配](docs/jd/README.md) | 从岗位反推复习优先级 | 技能雷达、缺口、项目话术 |
 
 ## 内容写作原则
