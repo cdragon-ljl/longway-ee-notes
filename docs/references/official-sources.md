@@ -18,6 +18,11 @@
 | Cortex-M NVIC | [Arm CMSIS-Core NVIC API](https://arm-software.github.io/CMSIS_6/latest/Core/group__NVIC__gr.html) | 复习中断使能、挂起、优先级和 CMSIS API |
 | Cortex-M Core | [Arm Cortex-M4 Generic User Guide](https://developer.arm.com/documentation/dui0553/latest/) | 核对异常、栈帧、NVIC、SysTick 等处理器行为 |
 | RISC-V 特权架构 | [RISC-V unified DB: Machine-Level ISA](https://riscv-software-src.github.io/riscv-unified-db/manual/html/isa/isa_20240411/chapters/machine.html) | 复习 `mtvec/mcause/mepc/mstatus/mie/mip` |
+| UART | [Espressif ESP-IDF: UART](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/peripherals/uart.html) | 复习 baud、data bits、parity、stop bits、FIFO、RS485 模式 |
+| I2C | [NXP UM10204: I2C-bus specification](https://www.nxp.com/docs/en/user-guide/UM10204.pdf) | 复习 SDA/SCL、START/STOP、ACK/NACK、地址、速率和仲裁 |
+| SPI | [Linux kernel docs: SPI summary](https://docs.kernel.org/spi/spi-summary.html) | 复习 SCLK/MOSI/MISO/CS、CPOL/CPHA、chip select 和事务语义 |
+| CAN/CAN FD | [Linux kernel docs: SocketCAN](https://docs.kernel.org/networking/can.html) | 复习 classic CAN、CAN FD、DLC、MTU、bitrate、错误状态和用户态调试 |
+| CAN 控制器 | [Zephyr docs: CAN controller](https://docs.zephyrproject.org/latest/hardware/peripherals/can/controller.html) | 复习 CAN 控制器 API、经典帧、CAN FD、过滤器和错误状态 |
 
 ## RTOS
 
