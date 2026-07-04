@@ -9,6 +9,7 @@
 - 外设驱动如何分层。
 - I2C/SPI/UART/CAN 调试。
 - 低功耗唤醒和时钟树。
+- OTA、Bootloader、安全启动和防变砖设计。
 
 ## Starter 页面
 
@@ -16,3 +17,4 @@
 - [RISC-V MCU 中断](riscv-interrupt.md)
 - [外设驱动分层](peripheral-driver.md)
 - [总线协议数据格式](bus-protocol-data-format.md)
+- [OTA 升级与 Bootloader](ota-bootloader.md)

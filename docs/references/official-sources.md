@@ -23,6 +23,11 @@
 | SPI | [Linux kernel docs: SPI summary](https://docs.kernel.org/spi/spi-summary.html) | 复习 SCLK/MOSI/MISO/CS、CPOL/CPHA、chip select 和事务语义 |
 | CAN/CAN FD | [Linux kernel docs: SocketCAN](https://docs.kernel.org/networking/can.html) | 复习 classic CAN、CAN FD、DLC、MTU、bitrate、错误状态和用户态调试 |
 | CAN 控制器 | [Zephyr docs: CAN controller](https://docs.zephyrproject.org/latest/hardware/peripherals/can/controller.html) | 复习 CAN 控制器 API、经典帧、CAN FD、过滤器和错误状态 |
+| MCUboot | [MCUboot: Bootloader design](https://docs.mcuboot.com/design.html) | 复习 bootloader、image slot、swap、trailer、签名和防回滚设计 |
+| MCUboot imgtool | [MCUboot: Image tool](https://docs.mcuboot.com/imgtool.html) | 复习密钥生成、公钥集成、镜像签名、version 和 security counter |
+| Zephyr OTA/DFU | [Zephyr: Over-the-Air Update](https://docs.zephyrproject.org/latest/services/device_mgmt/ota.html) | 复习 OTA、MCUboot、signed image、secondary slot 和升级流程 |
+| ESP-IDF OTA | [ESP-IDF: Over The Air Updates](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/system/ota.html) | 复习 ESP32 OTA 分区、下载、验证、回滚和 API 语义 |
+| ESP Secure Boot | [ESP-IDF: Secure Boot v2](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/security/secure-boot-v2.html) | 复习安全启动、签名验证和 eFuse/root of trust 思路 |
 
 ## RTOS
 
