@@ -11,9 +11,12 @@
   <div id="app"></div>
 
   <script>
+    const docsBasePath = window.location.pathname.replace(/[^/]*$/, '') || '/';
+
     window.$docsify = {
       name: '嵌入式面试知识库',
-      repo: '',
+      repo: 'cdragon-ljl/longway-ee-notes',
+      basePath: docsBasePath,
       loadSidebar: true,
       loadNavbar: true,
       coverpage: true,
@@ -22,8 +25,8 @@
       auto2top: true,
       mergeNavbar: true,
       alias: {
-        '/.*/_sidebar.md': '/_sidebar.md',
-        '/.*/_navbar.md': '/_navbar.md'
+        '/.*/_sidebar.md': `${docsBasePath}_sidebar.md`,
+        '/.*/_navbar.md': `${docsBasePath}_navbar.md`
       },
       search: {
         maxAge: 86400000,
